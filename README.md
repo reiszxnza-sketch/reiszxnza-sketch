@@ -33,7 +33,7 @@ from a team and contribute to useful digital products.
 
 | Project | What I worked on | Tools |
 | --- | --- | --- |
-| **Superman64_3D** | Player movement, camera switching, projectiles, and collisions in a 3D prototype | Unity, C# |
+| [**Unity 3D Gameplay Prototype**](https://github.com/reiszxnza-sketch/Unity-3D-Gameplay-Prototype.) | Academic Unity project: player movement, cameras, projectiles, and collisions | Unity, C# |
 | **Android app projects** | Login, registration, password recovery, and a social feed interface | Android Studio, Java, Kotlin, XML |
 | **MetroidVANIA** | Characters, scenes, and event-based logic in a 2D game prototype | Construct 3 |
 | **Visual design** | Logo, illustration, and layout studies | Adobe Illustrator |
@@ -48,7 +48,7 @@ from a team and contribute to useful digital products.
 
 </details>
 
-> Project links will be added as shareable versions become available.
+> More project links will be added as shareable versions become available.
 
 ## 🔬 Systems research
 
