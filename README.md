@@ -34,6 +34,7 @@ from a team and contribute to useful digital products.
 | Project | What I worked on | Tools |
 | --- | --- | --- |
 | [**Unity 3D Gameplay Prototype**](https://github.com/reiszxnza-sketch/Unity-3D-Gameplay-Prototype.) | Academic Unity project: player movement, cameras, projectiles, and collisions | Unity, C# |
+| [**Unity VR Academic Prototype**](https://github.com/reiszxnza-sketch/prototype-unityVR) | Basic VR scene study using Unity and XR template resources | Unity, VR/XR |
 | [**Maré de Prisma — Mining Prototype**](https://github.com/reiszxnza-sketch/roblox-mining-prototype) | Experimental mining game prototype built with AI assistance for testing and learning | Roblox Studio, Luau |
 | [**Android App Prototypes**](https://github.com/reiszxnza-sketch/android-app-prototypes) | Academic interface studies with registration, login, recovery, and feed layouts | Android Studio, Java, Kotlin, XML |
 | [**Construct 3 Prototypes**](https://github.com/reiszxnza-sketch/construct3-game-prototypes) | Academic 2D game, calculator, and stopwatch studies | Construct 3 |
