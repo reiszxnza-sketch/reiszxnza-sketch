@@ -20,7 +20,7 @@
 └─$ cat about.txt
 
 Hi, I'm Daniel — a high school student in Brazil and a technology learner.
-I'm in the final module of my course at BMS School of Technology and Creativity.
+I'm in the final module of my course at BMS School of Technology.
 
 I build Android app prototypes, 2D and 3D games, and visual layouts.
 I use AI-assisted tools to explore ideas, then review and improve what I create.
