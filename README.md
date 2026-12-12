@@ -72,8 +72,7 @@ I'm interested in working with teams in Brazil and internationally. **Languages:
 
 ## 📫 Contact
 
-- **Email:** [reiszxnza@gmail.com](mailto:reiszxnza@gmail.com)
-- 
+- **Email:** [reiszxnza@gmail.com](mailto:reiszxnza@gmail.com) 
 
 ```text
 ┌──(daniel@reiszxnza-sketch)─[~]
