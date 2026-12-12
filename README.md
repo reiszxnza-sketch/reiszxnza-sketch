@@ -48,7 +48,7 @@ from a team and contribute to useful digital products.
 
 </details>
 
-> More project links will be added as shareable versions become available.
+
 
 ## 🔬 Systems research
 
