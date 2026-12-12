@@ -35,9 +35,9 @@ from a team and contribute to useful digital products.
 | --- | --- | --- |
 | [**Unity 3D Gameplay Prototype**](https://github.com/reiszxnza-sketch/Unity-3D-Gameplay-Prototype.) | Academic Unity project: player movement, cameras, projectiles, and collisions | Unity, C# |
 | [**Maré de Prisma — Mining Prototype**](https://github.com/reiszxnza-sketch/roblox-mining-prototype) | Experimental mining game prototype built with AI assistance for testing and learning | Roblox Studio, Luau |
-| **Android app projects** | Login, registration, password recovery, and a social feed interface | Android Studio, Java, Kotlin, XML |
-| **MetroidVANIA** | Characters, scenes, and event-based logic in a 2D game prototype | Construct 3 |
-| **Visual design** | Logo, illustration, and layout studies | Adobe Illustrator |
+| [**Android App Prototypes**](https://github.com/reiszxnza-sketch/android-app-prototypes) | Academic interface studies with registration, login, recovery, and feed layouts | Android Studio, Java, Kotlin, XML |
+| [**Construct 3 Prototypes**](https://github.com/reiszxnza-sketch/construct3-game-prototypes) | Academic 2D game, calculator, and stopwatch studies | Construct 3 |
+| [**Visual Design Studies**](https://github.com/reiszxnza-sketch/visual-design-studies) | Academic illustration, logo, and composition studies | Adobe Illustrator |
 
 <details>
 <summary><strong>What I learned from these projects</strong></summary>
