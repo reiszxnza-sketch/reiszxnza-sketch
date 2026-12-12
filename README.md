@@ -1,4 +1,4 @@
-<h1 align="center">Daniel Reis da Silva</h1>
+<h1 align="center">Daniel Reis </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3500&pause=900&color=6F89D8&center=true&vCenter=true&width=720&lines=Student+Developer+%7C+Apps%2C+Games+%26+Interfaces;AI-Assisted+Prototyping+%7C+Creative+Technology;Open+to+Remote+Apprenticeships+%26+Internships" alt="Animated introduction: student developer, apps, games and interfaces" />
@@ -73,7 +73,7 @@ I'm interested in working with teams in Brazil and internationally. **Languages:
 ## 📫 Contact
 
 - **Email:** [reiszxnza@gmail.com](mailto:reiszxnza@gmail.com)
-- **LinkedIn:** add your profile link here when it is ready
+- 
 
 ```text
 ┌──(daniel@reiszxnza-sketch)─[~]
