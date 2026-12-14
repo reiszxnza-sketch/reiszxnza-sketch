@@ -7,7 +7,7 @@
 <p align="center">
   <a href="#-about-me">About</a> ·
   <a href="#-featured-projects">Projects</a> ·
-  <a href="#-systems-research">Research</a> ·
+  <a href="#-personal-projects">Personal Projects</a> ·
   <a href="#-contact">Contact</a>
 </p>
 
@@ -51,12 +51,6 @@ from a team and contribute to useful digital products.
 
 
 
-## 🔬 Systems research
-
-**Windows Internals and Memory Research — personal learning project**
-
-I study how Windows components interact with memory using C/C++, low-level debugging, and stability tests in isolated virtual machines. My reading also includes memory-observation evasion concepts, with a focus on understanding behavior and documenting results. This is a learning project, not a released product.
-
 ## 🎯 Areas of Practice
 
 <table>
@@ -64,39 +58,53 @@ I study how Windows components interact with memory using C/C++, low-level debug
     <td width="50%" valign="top">
       <strong>Game Prototypes</strong>
       <ul>
-        <li>Unity 3D gameplay scripts</li>
-        <li>Movement, cameras and projectiles</li>
-        <li>Construct 3 layouts and event logic</li>
+        <li>Unity 3D movement, jumping and camera controls</li>
+        <li>Projectile and collision behavior in C# scripts</li>
+        <li>Construct 3 layouts and visual event sheets</li>
+        <li>2D game, calculator and stopwatch exercises</li>
+        <li>Roblox mining prototype as a personal AI learning test</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>App Interfaces</strong>
+      <strong>Android App Studies</strong>
       <ul>
-        <li>Android screen studies</li>
-        <li>Registration, login and feed layouts</li>
-        <li>Java, Kotlin and XML project structure</li>
+        <li>E-commerce, registration and login screens</li>
+        <li>Password recovery and social feed layouts</li>
+        <li>Activities, models and adapters in project structure</li>
+        <li>Java and Kotlin source with XML layouts</li>
+        <li>Introductory app navigation and interface organization</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Visual Design</strong>
+      <strong>Visual and VR Studies</strong>
       <ul>
-        <li>Vector illustration studies</li>
-        <li>Logo and composition exercises</li>
-        <li>Adobe Illustrator files</li>
+        <li>Vector illustration and logo exercises</li>
+        <li>Composition work in Adobe Illustrator</li>
+        <li>Basic Unity VR scene structure</li>
+        <li>Exploration of XR template resources</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <strong>Project Documentation</strong>
+      <strong>Project Presentation</strong>
       <ul>
         <li>Project overviews and structure maps</li>
-        <li>Selected public examples</li>
-        <li>Clear scope and limitations in READMEs</li>
+        <li>Selected public examples and learning notes</li>
+        <li>Descriptions of screens, systems and interactions</li>
+        <li>Clear scope and limitations in repository READMEs</li>
       </ul>
     </td>
   </tr>
 </table>
+
+## 🧪 Personal Projects
+
+**Maré de Prisma — Roblox mining prototype**  
+A test project for exploring how AI tools can support the creation of a Roblox game prototype. I use it to study the resulting gameplay structure, interface and progression systems. [Project overview](https://github.com/reiszxnza-sketch/roblox-mining-prototype).
+
+**Windows systems and memory study**  
+A personal study based on C/C++ code and Windows system components. My focus is understanding memory-related behavior, reviewing low-level software structure and documenting observations from controlled tests. This is a learning project; no complete source or executable is published here.
 
 ## 🛠️ Languages & Tools
 
@@ -138,10 +146,6 @@ I study how Windows components interact with memory using C/C++, low-level debug
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=4200&pause=1200&color=AAB8D8&center=true&vCenter=true&width=680&lines=Build+%E2%86%92+Test+%E2%86%92+Learn+%E2%86%92+Improve;One+project+at+a+time" alt="Animated motto: build, test, learn, improve" />
 </p>
-
-## 🌍 Remote collaboration
-
-I'm interested in working with teams in Brazil and internationally. **Languages:** native Portuguese and advanced English for technical reading and communication, based on my current self-assessment.
 
 ## 📫 Contact
 
