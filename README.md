@@ -57,6 +57,47 @@ from a team and contribute to useful digital products.
 
 I study how Windows components interact with memory using C/C++, low-level debugging, and stability tests in isolated virtual machines. My reading also includes memory-observation evasion concepts, with a focus on understanding behavior and documenting results. This is a learning project, not a released product.
 
+## 🎯 Areas of Practice
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Game Prototypes</strong>
+      <ul>
+        <li>Unity 3D gameplay scripts</li>
+        <li>Movement, cameras and projectiles</li>
+        <li>Construct 3 layouts and event logic</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>App Interfaces</strong>
+      <ul>
+        <li>Android screen studies</li>
+        <li>Registration, login and feed layouts</li>
+        <li>Java, Kotlin and XML project structure</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Visual Design</strong>
+      <ul>
+        <li>Vector illustration studies</li>
+        <li>Logo and composition exercises</li>
+        <li>Adobe Illustrator files</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Project Documentation</strong>
+      <ul>
+        <li>Project overviews and structure maps</li>
+        <li>Selected public examples</li>
+        <li>Clear scope and limitations in READMEs</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
 ## 🛠️ Languages & Tools
 
 <p align="center"><strong>Languages and formats used in the documented projects</strong></p>
