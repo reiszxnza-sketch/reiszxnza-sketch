@@ -59,25 +59,23 @@ I study how Windows components interact with memory using C/C++, low-level debug
 
 ## 🛠️ Languages & Tools
 
+<p align="center"><strong>Languages and formats used in the documented projects</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/C%23-Unity-6F89D8?style=for-the-badge" alt="C# used in Unity project" />
+  <img src="https://img.shields.io/badge/C%23-Unity-6F89D8?style=for-the-badge" alt="C# in Unity gameplay scripts" />
   <img src="https://img.shields.io/badge/Java-Android-6F89D8?style=for-the-badge" alt="Java in Android project" />
   <img src="https://img.shields.io/badge/Kotlin-Android-6F89D8?style=for-the-badge" alt="Kotlin in Android project" />
-  <img src="https://img.shields.io/badge/XML-Android%20layouts-6F89D8?style=for-the-badge" alt="XML in Android layouts" />
-  <img src="https://img.shields.io/badge/Luau-Roblox%20AI%20study-6F89D8?style=for-the-badge" alt="Luau in Roblox AI learning project" />
+  <img src="https://img.shields.io/badge/XML-Android-6F89D8?style=for-the-badge" alt="XML in Android layouts" />
+  <img src="https://img.shields.io/badge/Luau-Roblox-6F89D8?style=for-the-badge" alt="Luau in Roblox learning prototype" />
 </p>
 
+<p align="center"><strong>Tools used in the documented projects</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Unity-3D%20%26%20VR-26375C?style=for-the-badge" alt="Unity 3D and VR" />
+  <img src="https://img.shields.io/badge/Unity-3D%20%26%20VR-26375C?style=for-the-badge" alt="Unity" />
   <img src="https://img.shields.io/badge/Roblox%20Studio-Prototype-26375C?style=for-the-badge" alt="Roblox Studio" />
-  <img src="https://img.shields.io/badge/Android%20Studio-App%20studies-26375C?style=for-the-badge" alt="Android Studio" />
-  <img src="https://img.shields.io/badge/Construct%203-2D%20studies-26375C?style=for-the-badge" alt="Construct 3" />
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-Visual%20studies-26375C?style=for-the-badge" alt="Adobe Illustrator" />
+  <img src="https://img.shields.io/badge/Android%20Studio-Apps-26375C?style=for-the-badge" alt="Android Studio" />
+  <img src="https://img.shields.io/badge/Construct%203-2D-26375C?style=for-the-badge" alt="Construct 3" />
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-Design-26375C?style=for-the-badge" alt="Adobe Illustrator" />
 </p>
-
-<p align="center"><strong>Also studying:</strong> Python fundamentals · C/C++ for Windows systems research · GitHub documentation</p>
-
-> The badges describe technologies present in my academic studies and documented projects. They are not a claim of professional-level proficiency. AI-assisted development refers specifically to the Roblox learning prototype.
 
 ## 📊 GitHub Activity
 
