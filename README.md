@@ -83,6 +83,10 @@ I study how Windows components interact with memory using C/C++, low-level debug
 ## 📊 GitHub Activity
 
 <p align="center">
+  <img src="assets/project-languages.svg" alt="Languages and formats documented in Daniel's projects: C#, Java, Kotlin, XML, Luau and C/C++" />
+</p>
+
+<p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=reiszxnza-sketch&show_icons=true&theme=github_dark&hide_border=true&title_color=6F89D8&icon_color=6F89D8" alt="Daniel's public GitHub activity statistics" />
 </p>
 
