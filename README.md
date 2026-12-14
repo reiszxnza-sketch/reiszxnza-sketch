@@ -23,7 +23,6 @@ Hi, I'm Daniel — a high school student in Brazil and a technology learner.
 I'm in the final module of my course at BMS School of Technology.
 
 I build Android app prototypes, 2D and 3D games, and visual layouts.
-My academic projects were made without AI-generated code. My Roblox mining prototype is a separate learning experiment exploring how AI can help create a game prototype.
 
 Current goal: a remote apprenticeship or internship where I can learn
 from a team and contribute to useful digital products.
