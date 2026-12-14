@@ -1,6 +1,8 @@
 <h1 align="center">Daniel Reis </h1>
 
-<p align="center"><strong>Student Developer | Apps, Games &amp; Interfaces</strong></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3500&pause=900&color=6F89D8&center=true&vCenter=true&width=720&lines=Student+Developer+%7C+Apps%2C+Games+%26+Interfaces;Academic+Projects+%7C+Learning+by+Building;Open+to+Remote+Apprenticeships" alt="Animated introduction: student developer, academic projects, open to remote apprenticeships" />
+</p>
 
 <p align="center">
   <a href="#-about-me">About</a> ·
