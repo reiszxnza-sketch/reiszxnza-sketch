@@ -87,14 +87,10 @@ I study how Windows components interact with memory using C/C++, low-level debug
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=reiszxnza-sketch&show_icons=true&theme=github_dark&hide_border=true&title_color=6F89D8&icon_color=6F89D8" alt="Daniel's public GitHub activity statistics" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=reiszxnza-sketch&theme=github-dark-blue&hide_border=true" alt="Daniel's GitHub contribution streak" />
 </p>
 
-<p align="center"><sub>These activity cards update automatically from GitHub. The project technologies above are based on documented work; this public portfolio contains selected samples rather than full project files.</sub></p>
+<p align="center"><sub>The contribution streak updates automatically from GitHub. The language chart shows documented project technologies without usage percentages; this public portfolio contains selected samples rather than full project files.</sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=4200&pause=1200&color=AAB8D8&center=true&vCenter=true&width=680&lines=Build+%E2%86%92+Test+%E2%86%92+Learn+%E2%86%92+Improve;One+project+at+a+time" alt="Animated motto: build, test, learn, improve" />
