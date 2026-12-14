@@ -82,15 +82,20 @@ I study how Windows components interact with memory using C/C++, low-level debug
 
 ## 📊 GitHub Activity
 
-<p align="center">
-  <img src="assets/project-languages.svg" alt="Languages and formats documented in Daniel's projects: C#, Java, Kotlin, XML, Luau and C/C++" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top">
+      <img width="420" src="https://github-readme-stats.vercel.app/api?username=reiszxnza-sketch&show_icons=true&hide_rank=true&hide_border=true&bg_color=0d1117&title_color=4f9cff&text_color=e6edf3&icon_color=4f9cff&include_all_commits=true" alt="Daniel's live GitHub statistics" />
+    </td>
+    <td align="center" valign="top">
+      <img width="420" src="assets/project-languages.svg" alt="Blue chart of languages and formats documented in Daniel's projects" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=reiszxnza-sketch&theme=github-dark-blue&hide_border=true" alt="Daniel's GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=reiszxnza-sketch&theme=github-dark-blue&hide_border=true&background=0D1117&ring=4F9CFF&fire=4F9CFF&currStreakNum=4F9CFF&sideNums=4F9CFF" alt="Daniel's live GitHub contribution streak" />
 </p>
-
-<p align="center"><sub>The contribution streak updates automatically from GitHub. Each percentage in the blue chart represents one of the six documented language or format categories (1/6, rounded); it does not measure code volume, usage time, or proficiency. This public portfolio contains selected samples rather than full project files.</sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=4200&pause=1200&color=AAB8D8&center=true&vCenter=true&width=680&lines=Build+%E2%86%92+Test+%E2%86%92+Learn+%E2%86%92+Improve;One+project+at+a+time" alt="Animated motto: build, test, learn, improve" />
